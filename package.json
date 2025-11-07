@@ -1,6 +1,6 @@
 {
   "name": "mcp-ha-proxy",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "A proxy server that forwards MCP stdio protocol to streamable HTTP MCP servers with auto-reconnection",
   "main": "dist/index.js",
   "type": "module",
@@ -8,7 +8,7 @@
     "mcp-ha-proxy": "./dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node18 --format=esm --outfile=dist/index.js --banner:js=\"#!/usr/bin/env node\" --sourcemap",
     "prepare": "npm run build",
     "prepublishOnly": "npm run build"
   },

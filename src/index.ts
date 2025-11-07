@@ -1,5 +1,3 @@
-#!/usr/bin/env node
-
 import { Server } from '@modelcontextprotocol/sdk/server/index.js';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import {
@@ -85,7 +83,7 @@ const ensureMcpClient = async (): Promise<Client> => {
 
     logger.info(`Connecting to MCP server at ${config.url}`);
     mcpClient = new Client(
-      { name: 'mcp-ha-proxy', version: '0.1.1' },
+      { name: 'mcp-ha-proxy', version: '0.1.2' },
       { capabilities: {} }
     );
     
@@ -217,7 +215,7 @@ async function main() {
   const server = new Server(
     {
       name: 'mcp-ha-proxy',
-      version: '0.1.1',
+      version: '0.1.2',
     },
     {
       capabilities: {
