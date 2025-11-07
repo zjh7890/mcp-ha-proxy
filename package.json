@@ -1,0 +1,39 @@
+{
+  "name": "mcp-ha-proxy",
+  "version": "0.1.0",
+  "description": "A proxy server that forwards MCP stdio protocol to streamable HTTP MCP servers with auto-reconnection",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "mcp-ha-proxy": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "proxy",
+    "stdio",
+    "streamable",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
