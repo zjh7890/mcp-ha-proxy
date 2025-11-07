@@ -85,7 +85,7 @@ const ensureMcpClient = async (): Promise<Client> => {
 
     logger.info(`Connecting to MCP server at ${config.url}`);
     mcpClient = new Client(
-      { name: 'mcp-ha-proxy', version: '0.1.0' },
+      { name: 'mcp-ha-proxy', version: '0.1.1' },
       { capabilities: {} }
     );
     
@@ -217,7 +217,7 @@ async function main() {
   const server = new Server(
     {
       name: 'mcp-ha-proxy',
-      version: '0.1.0',
+      version: '0.1.1',
     },
     {
       capabilities: {
